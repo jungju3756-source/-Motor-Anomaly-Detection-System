@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pkl
+training-data/
+training-data-new/
+training-data.Zip
+*.png
+*.jpg
+data_analysis_summary.csv
+KakaoTalk*
